@@ -272,6 +272,8 @@ P é uma pontuação heurística, não uma probabilidade estatística calibrada.
 | baixa | 5 a 7 | Inspecionar |
 | sem intervenção imediata | R < 5 ou Normal | Monitorar (fora da fila) |
 
+![Matriz de risco — probabilidade de falha × criticidade do ativo](img/03_matriz_risco.png)
+
 Um ativo normal fica fora da fila independentemente do valor de R. Os limites e pesos são propostas iniciais, não prescrições normativas.
 
 **Fila de manutenção:** ordena por R (maior primeiro); em empate, maior criticidade; persistindo, a ocorrência aberta há mais tempo. Ativos "sem intervenção imediata" **não entram na fila**, como pede a Frente 2.
