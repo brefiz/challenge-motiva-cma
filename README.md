@@ -7,11 +7,11 @@ Ciência da Computação — turma 1CCOS | 02 de dezembro de 2026
 
 | Integrante | RM |
 |---|---|
-| Reinaldo Dias Esteves Macieira Júnior | A preencher |
+| Reinaldo Dias Esteves Macieira Júnior | 576318 |
 | Gabriel Eduardo Alvite Mendes | 576675 |
 | Beatriz Lopes de Lima | 575983 |
-| Abner Miranda Romao | A preencher |
-| Bianca Pavan Andre | A preencher |
+| Abner Miranda Romao | 576928 |
+| Bianca Pavan Andre | 574521 |
 
 ## 2. Problema e contexto da Motiva
 
