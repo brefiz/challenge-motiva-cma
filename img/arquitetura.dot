@@ -1,0 +1,15 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad="0.15",nodesep="0.25",ranksep="0.32",fontname="DejaVu Sans"];
+ node [shape=box,style="rounded,filled",fillcolor="#F0EBF9",color="#7954AD",fontname="DejaVu Sans",fontsize=12,margin="0.22,0.12"];
+ edge [color="#7856A4",arrowsize=.7,fontname="DejaVu Sans",fontsize=10];
+ a [label="1 · FONTES\nCFTV · PMV · SAT · SCA · Callbox · Radar"];
+ b [label="2 · AQUISIÇÃO\nAPI / telemetria · CSV · manutenção"];
+ c [label="3 · BRONZE\nRegistros brutos e históricos"];
+ d [label="SILVER\nValidação, padronização e cadastro por ID"];
+ e [label="GOLD\nIndicadores e séries diárias"];
+ f [label="4 · DIAGNÓSTICO E PROGNÓSTICO\nRegras determinísticas + regressão linear"];
+ g [label="5 · PRIORIZAÇÃO\nR = P × I · fila de manutenção"];
+ h [label="6 · DASHBOARD\nIndicadores · fila · localização · justificativa",fillcolor="#E5D9FA"];
+ i [label="Registro das intervenções\ne novas ocorrências",fillcolor="#F6F4F8"];
+ a->b->c->d->e->f->g->h; h->i; i->c [label="retroalimentação",constraint=false];
+}

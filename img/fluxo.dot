@@ -1,0 +1,6 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad=.1,nodesep=.3,ranksep=.3];
+ node [fontname="DejaVu Sans",fontsize=11,shape=box,style="rounded,filled",color="#7954AD",fillcolor="#F0EBF9",margin=.12]; edge [fontname="DejaVu Sans",fontsize=10,color="#7954AD",arrowsize=.7];
+ a [label="Validar registro"]; b [shape=diamond,label="Dados desatualizados\nou status desconhecido?"]; c [shape=diamond,label="Indisponível ou\nfalha alta aberta?" ]; d [shape=diamond,label="Degradado, ocorrência,\nqueda ou preventiva vencida?"]; s [label="Sem diagnóstico atualizado",fillcolor="#E5E7EB"]; k [label="Crítico",fillcolor="#FADDDD"]; t [label="Atenção",fillcolor="#FBEAC1"]; n [label="Normal",fillcolor="#DCEFE2"];
+ a->b; b->s [label="Sim"]; b->c [label="Não"]; c->k [label="Sim"]; c->d [label="Não"]; d->t [label="Sim"]; d->n [label="Não"];
+}

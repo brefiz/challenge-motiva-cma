@@ -1,0 +1,165 @@
+{
+  "EQ001": {
+    "tipo": "Câmera CFTV",
+    "localizacao": {
+      "rodovia": "BR-000",
+      "km": 15,
+      "sentido": "Norte"
+    },
+    "criticidade": "alta",
+    "status_operacional": "operacional",
+    "classificacao": "normal",
+    "ultima_comunicacao": "2026-11-30T10:00:00-03:00",
+    "ocorrencias_abertas": [],
+    "proxima_manutencao": "2026-12-10",
+    "prioridade_manutencao": "sem intervenção imediata",
+    "disponibilidade_diaria_pct": [
+      99.8,
+      99.7,
+      99.9,
+      99.6,
+      99.8,
+      99.7,
+      99.5,
+      99.8,
+      99.7,
+      99.6
+    ]
+  },
+  "EQ002": {
+    "tipo": "Radar de velocidade",
+    "localizacao": {
+      "rodovia": "BR-000",
+      "km": 32,
+      "sentido": "Sul"
+    },
+    "criticidade": "alta",
+    "status_operacional": "degradado",
+    "classificacao": "atencao",
+    "ultima_comunicacao": "2026-11-30T10:00:00-03:00",
+    "ocorrencias_abertas": [
+      {
+        "id": "OC001",
+        "inicio": "2026-11-30T08:00:00-03:00",
+        "severidade": "media"
+      }
+    ],
+    "proxima_manutencao": "2026-12-15",
+    "prioridade_manutencao": "media",
+    "disponibilidade_diaria_pct": [
+      99.0,
+      98.7,
+      98.9,
+      98.3,
+      98.0,
+      97.6,
+      97.8,
+      97.2,
+      96.9,
+      96.5
+    ]
+  },
+  "EQ003": {
+    "tipo": "Painel de mensagens variáveis",
+    "localizacao": {
+      "rodovia": "BR-000",
+      "km": 48,
+      "sentido": "Norte"
+    },
+    "criticidade": "alta",
+    "status_operacional": "indisponivel",
+    "classificacao": "critico",
+    "ultima_comunicacao": "2026-11-30T10:00:00-03:00",
+    "ocorrencias_abertas": [
+      {
+        "id": "OC002",
+        "inicio": "2026-11-30T09:00:00-03:00",
+        "severidade": "alta"
+      }
+    ],
+    "proxima_manutencao": "2026-12-20",
+    "prioridade_manutencao": "alta",
+    "disponibilidade_diaria_pct": [
+      99.4,
+      99.2,
+      98.9,
+      98.0,
+      96.5,
+      93.0,
+      85.0,
+      72.0,
+      55.0,
+      40.0
+    ]
+  },
+  "EQ004": {
+    "tipo": "Callbox",
+    "localizacao": {
+      "rodovia": "BR-000",
+      "km": 87,
+      "sentido": "Norte"
+    },
+    "criticidade": "muito alta",
+    "status_operacional": "operacional",
+    "classificacao": "atencao",
+    "ultima_comunicacao": "2026-11-30T11:30:00-03:00",
+    "ocorrencias_abertas": [],
+    "proxima_manutencao": "2026-12-22",
+    "prioridade_manutencao": "alta",
+    "disponibilidade_diaria_pct": [
+      99.5,
+      98.9,
+      97.6,
+      96.8,
+      95.1,
+      94.6,
+      92.4,
+      91.0,
+      89.8,
+      88.5
+    ]
+  },
+  "EQ005": {
+    "tipo": "Estação meteorológica (SCA)",
+    "localizacao": {
+      "rodovia": "BR-000",
+      "km": 60,
+      "sentido": "Sul"
+    },
+    "criticidade": "media",
+    "status_operacional": "desconhecido",
+    "classificacao": "sem diagnostico atualizado",
+    "ultima_comunicacao": "2026-11-27T09:00:00-03:00",
+    "ocorrencias_abertas": [],
+    "proxima_manutencao": "2026-12-18",
+    "prioridade_manutencao": "media",
+    "disponibilidade_diaria_pct": null
+  },
+  "EQ006": {
+    "tipo": "Sistema de análise de tráfego (SAT)",
+    "localizacao": {
+      "rodovia": "BR-000",
+      "km": 71,
+      "sentido": "Norte"
+    },
+    "criticidade": "media",
+    "status_operacional": "operacional",
+    "classificacao": "atencao",
+    "ultima_comunicacao": "2026-11-30T11:00:00-03:00",
+    "ocorrencias_abertas": [],
+    "proxima_manutencao": "2026-11-20",
+    "prioridade_manutencao": "baixa",
+    "disponibilidade_diaria_pct": [
+      99.9,
+      99.8,
+      99.9,
+      99.9,
+      99.7,
+      99.9,
+      99.8,
+      99.9,
+      99.8,
+      99.9
+    ]
+  }
+}
