@@ -569,7 +569,7 @@ O script imprime classificação, risco, prioridade e ordem da fila, além de ge
 - NUMPY DEVELOPERS. *numpy.polyfit*. https://numpy.org/doc/stable/reference/generated/numpy.polyfit.html.
 - Documentação técnica do grupo: pesquisa da Frente 1 (`Challenge.pdf`); modelo de dados e exemplos JSON; arquitetura e regras (`README_frente3.md`); documento de alinhamento entre Frentes 2 e 3.
 
-As referências normativas são bases conceituais, não certificações do sistema; os pesos e limiares do CMA são hipóteses do grupo a validar.
+
 
 ## Encerramento — O que será desenvolvido na próxima etapa
 
